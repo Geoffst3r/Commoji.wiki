@@ -34,7 +34,7 @@ As a logged in user, I want to be able to send a DM to someone else.
 ## Get Direct Message page between self and another person:
 As a logged in user, I want to be able to access DMs between self and someone else.
 
--   **When I'm on the /channels@me/other_user_id page:**:
+-   **When I'm on the /channels@me/other_user_id page:**
 
     -   I can access the DMs shared between self and the other person
 
