@@ -1,4 +1,12 @@
-# For all features listed below, the user has to be logged in
+User Auth
+> * a user will be able to sign up for an account. Once they sign in, they will be logged in automatically.
+> * if the user has an account, they can sign in with the email/username that they signed up with, and their password.
+> * attempting to log in with a username/email password combination that does not exist shows an 'invalid user' message.
+> * a user will need to be logged in to access the features of this App...if the user is not logged in, the Modal login page will be displayed.
+> * demo login feature is available on the login page.
+> * users will not be able to create an account with a email/username combo that has previously been created.
+
+## For all features listed below, the user has to be logged in
 1. Servers 
 > * Servers can be searched for, in addition to full CRUD functionality.
 2. Channels within Servers (To access the channels within the server, the user has to be a member of that server)
