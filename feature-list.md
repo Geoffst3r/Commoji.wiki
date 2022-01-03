@@ -1,3 +1,5 @@
+Hosted on Heroku
+
 User Auth
 > * a user will be able to sign up for an account. Once they sign in, they will be logged in automatically.
 > * if the user has an account, they can sign in with the email/username that they signed up with, and their password.
