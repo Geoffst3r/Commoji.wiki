@@ -16,7 +16,6 @@
   * When I am on the `/channels/:serverId/:channelId` i can go to my message and delete it
       * So that I can read and I can delete the message
 ***
-***
 # Direct Messaging
 ## Get All Direct Messages:
 As a logged in user, I want to be able to access the Direct Messages (DM) shared between self and others.
