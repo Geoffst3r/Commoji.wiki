@@ -37,6 +37,35 @@
 
 ***
 
+# Channels
+
+## Viewing Channels 
+* As a logged in and authorized user, I can view channels on servers I own and am a part of.
+    * When I am on a server’s page, I can view all of the channels within that server.
+ 	* I can navigate to an individual channel and see the messages within it.
+ 		* So that I can see message and where best to chat for the topic I am interesting in.
+
+
+
+
+## Creating Channels
+* As a logged in and authorized user, I can create channels on any server I own.
+		* When I click the new channel button, I can name and create a new channel.
+ 			* So that I can create channels of separate topics.
+
+## Updating Channels
+* As a logged in and authorized user, I can update the name of a channel on a server I own.
+ 	* When I click the edit button of a specific channel:
+		* I can change the name of the channel to better fit what actually happens in there.
+
+## Deleting Channels
+* As a logged in and authorized user, I can delete a channel on a server I own.
+    * When I click the delete button of a channel, it prompts for confirmation.
+* 	* Clicking delete removes the channel and all messages within it.
+	* So that channels which are no longer necessary can be removed. 
+
+***
+
 # Live Chat
 ## Create A Message
 * As a logged in User, I want to be able to post a Message with a input field in the channel im in
