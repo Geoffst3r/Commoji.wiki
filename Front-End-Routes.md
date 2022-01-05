@@ -22,19 +22,22 @@ This page displays all of the user's available servers, as well as the option to
 * `GET /`
 
 ## `/servers/`
-### This is a component that displays all the servers- a POST request is used to create a new server.
+### Servers
+This is a component that displays all the servers- a POST request is used to create a new server.
 
 * `GET /servers` - Get the server list
 * `POST /servers` - Create New Server
 
 ## `/servers/:serverId`
-### This is a page that displays the channels within a servers, and opens to the #main channel- the server owner will be able to POST to create new channels.
+### Individual Servers 
+This is a page that displays the channels within a servers, and opens to the #main channel- the server owner will be able to POST to create new channels.
 
 * `GET /servers/:serverId` - Get the specific server
 * `POST /servers/:serverId` - Create New Channel on Server
 
 ## `/servers/:serverId/:channelId`
-### This will display a specific channel, which will display all of the messages of that channel with the most recent being on the bottom. 
+### Individual Channel
+This will display a specific channel, which will display all of the messages of that channel with the most recent being on the bottom. 
 
 * `GET /servers/:serverId` - Get the specific channel on a specific server
 
