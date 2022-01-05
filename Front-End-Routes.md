@@ -21,7 +21,7 @@ This page displays all of the user's available servers, as well as the option to
 
 * `GET /`
 
-## `/servers/
+## `/servers/`
 ### This is a component that displays all the servers- a POST request is used to create a new server.
 
 * `GET /servers` - Get the server list
@@ -33,7 +33,7 @@ This page displays all of the user's available servers, as well as the option to
 * `GET /servers/:serverId` - Get the specific server
 * `POST /servers/:serverId` - Create New Channel on Server
 
-## `/servers/:serverId/:channelId
+## `/servers/:serverId/:channelId`
 ### This will display a specific channel, which will display all of the messages of that channel with the most recent being on the bottom. 
 
 * `GET /servers/:serverId` - Get the specific channel on a specific server
