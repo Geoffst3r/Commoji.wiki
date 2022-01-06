@@ -1,24 +1,37 @@
 
-## `/servers/`
+## `/api/channels/`
 ### Servers
 
-* `POST api/servers` - Create New Server
+* `POST /api/channels` - Create New Server
 
-## `/servers/:serverId`
+## `/channels/:serverId`
 ### Individual Servers 
 
-* `GET api/servers/:serverId` - Access a particular server
-* `PUT api/servers/:serverId` - Update Name of Server
-* `DELETE api/servers/:serverId` - Delete Server and all of it's associated channels
+* `GET /api/channels/:serverId` - Access a particular server
+* `PUT /api/channels/:serverId` - Update Name of Server
+* `DELETE /api/channels/:serverId` - Delete Server and all of it's associated channels
 
-## `/servers/:serverId/channels`
+## `/api/channels/:serverId/`
 
-* `POST api/servers/:serverId/channels` - Create New Channel on Server
+* `POST /api/channels/:serverId/` - Create New Channel on Server
 
-## `/servers/:serverId/channels/:channelId`
+## `/api/channels/:serverId/:channelId`
 ### Individual Channel
 
-* `GET api/servers/:serverId/channels/:channelId` - Access a particular channel of a server
-* `PUT api/servers/:serverId/channels/:channelId` - Update name of channel on server
-* `DELETE api/servers/:serverId/channels/:channelId` - Delete Channel from server
+* `GET /api/channels/:serverId/:channelId` - Access a particular channel of a server and its messages
+* `PUT /api/channels/:serverId/:channelId` - Update name of channel on server
+* `DELETE api/channels/:serverId/:channelId` - Delete Channel from server and all of its associated messages
+
+## `/api/channels/:serverId/:channelId/`
+### Messages
+
+* `POST /api/channels/:serverId/:channelId/` - Add a message to a channel
+
+## `/api/messages/:messageId/:reaction`
+### 
+* `GET /api/messages/:messageId/:reaction` - Get all reactions from a message
+* `POST /api/messages/:messageId/:reaction` - Add a reaction to a message
+
+
+
 
