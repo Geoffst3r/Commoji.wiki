@@ -118,7 +118,7 @@
 ***
 # Reactions
 ## Get Reactions:
-*As a logged in user, I want to be able to see the reactions on a message.
+* As a logged in user, I want to be able to see the reactions on a message.
   * When I'm on the `/channels/:serverId/:channelId` page:
     * I can see all Reactions on a message
 ## Post a Reaction
