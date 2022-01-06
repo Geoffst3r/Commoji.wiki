@@ -24,7 +24,7 @@
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
-| description | text      | not null              |
+| title       | text      | not null              |
 | serverId    | int       | not null, foreign key |
 
 * `userId` references `Users` table
