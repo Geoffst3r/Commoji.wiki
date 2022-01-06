@@ -15,5 +15,5 @@ User Auth
 > * If the user is the creator of the server, they have full CRUD functionality for channels within the server.
 3. Live Chat
 > * Users can post within the channels of a server, respond to previously made posts/comments.
-4. Direct Messaging via Private Servers
-> * Users may send messages to other users, working similar to Live Chat
+4. Emoji reactions to messages
+> * Users may add/delete their own reaction to a message
