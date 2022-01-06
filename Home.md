@@ -19,3 +19,7 @@ API routes that will be used by the frontend routes for accessing the database f
 ## [Front End Routes](./Front-End-Routes)
 
 Routes that return an HTML page that the user can interact with
+
+## [Redux State](./Redux-State)
+
+State of the Redux on initialization 
