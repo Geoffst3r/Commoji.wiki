@@ -1,3 +1,4 @@
+![image](https://github.com/Geoffst3r/python-group-project/blob/main/images/Database%20Schema.PNG)
 ## Users
 
 | Column name    | Data Type     | Details               |
