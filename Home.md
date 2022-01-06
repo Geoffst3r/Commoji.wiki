@@ -16,6 +16,6 @@ Schema of the PostgresQL database
 
 API routes that will be used by the frontend routes for accessing the database from the backend
 
-##[Front End Routes](./Front-End-Routes)
+## [Front End Routes](./Front-End-Routes)
 
 Routes that return an HTML page that the user can interact with
