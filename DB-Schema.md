@@ -14,7 +14,7 @@
 | id          | int          | not null, primary key |
 | title       | string(100)  | not null              |
 | description | text         | not null              |
-| userId      | int          | not null, foreign key |
+| ownerId      | int          | not null, foreign key |
 
 * `userId` references `Users` table
 
@@ -38,7 +38,6 @@
 | channelId   | int       | not null, foreign key |
 | message     | text      | not null              |
 | userId      | int       | not null, foreign key |
-| reactionId  | int       | foreign key           |
 
 * `userId` references `Users` table
 * `channelId` references `Channel` table
