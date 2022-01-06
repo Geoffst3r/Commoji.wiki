@@ -8,6 +8,7 @@
 ### Individual Servers 
 
 * `PUT api/servers/:serverId` - Update Name of Server
+* `DELETE api/servers/:serverId` - Delete Server and all of it's associated channels
 
 ## `/servers/:serverId/channels`
 
