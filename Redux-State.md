@@ -13,7 +13,7 @@
       1: {
          id: 1,
          title: "ServerName",
-         description: "A place to chat"
+         description: "A place to chat",
          userId: 1
       },
       2: {
@@ -58,8 +58,8 @@
       },
       5: {
          id: 5,
-         title: "Art",
-         description: "Place to talk about art",
+         title: "Movies",
+         description: "Place to talk about movies",
          userId: 1,
          serverId: 1,
          messages: {}
