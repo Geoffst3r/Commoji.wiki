@@ -10,4 +10,4 @@ List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](./db-schema)
 
-Database tables
+Schema of the PostgresQL database
