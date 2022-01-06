@@ -49,8 +49,8 @@
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
-| channelId   | int       | not null, foreign key |
-| message     | text      | not null              |
+| messageId   | int       | not null, foreign key |
+| reaction    | text      | not null              |
 | userId      | int       | not null, foreign key |
 
 * `userId` references `Users` table
