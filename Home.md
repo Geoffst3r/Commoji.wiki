@@ -8,6 +8,6 @@ List of features of this project
 
 List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema](./database-schema)
+## [Database Schema](./db-schema)
 
 Database tables
