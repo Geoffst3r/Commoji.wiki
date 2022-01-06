@@ -11,12 +11,12 @@
 (excluding password) so that I may retry without needing to refill forms I entered valid data into.
 
 ### Log in
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+* As a registered and authorized user, I want to be able to log in to the website via a log-in form.
 * When I'm on the ```/``` page:
   * I would like to be able to enter my email and password on a clearly organized form.
   * I would like the website to log me in after completing the sign-in form in order to immediately access the site's functionality.
   * When I enter invalid data on the log-up form:
-    * I would like the website to display a list of the validations I failed to meet, and then repopulate the form with the valid entries (excluding password) so that I may retry without needing to refill forms I entered valid data into.
+    * I would like the website to notify me of this with an error message.
 
 ### **Demo User**
  * As an unregistered and unauthorized user, I would like an easily accessible and clear button on both the ```/signup``` and ```/``` pages to 
@@ -28,7 +28,7 @@
 ### Log Out 
 * As a logged in user, I want to easily log out with a LogOut button on the navigation bar
 * While on any page of the site:
- * I can log out of my account and be redirected to the home page showing recently asked questions.
+ * I can log out of my account and be redirected to the login page.
    * So that I can easily log out to keep my information secure.
 
 
@@ -37,8 +37,8 @@
 # Servers
 
 ### View Servers
-* As a logged in user, I want to be able to view a selection servers via a persistent sidebar:
-    * I can view the servers which I am a member of
+* As a logged in user, I want to be able to view a selection of accessible servers via a persistent sidebar:
+    * An accessible server is one that I am a member of
     * I can click “explore public-servers” to see a list of servers
         * So that I can access the channels within these servers
 
@@ -95,25 +95,25 @@
 ## Deleting Channels
 * As a logged in and authorized user, I can delete a channel on a server I own.
     * When I click the delete button of a channel, it prompts for confirmation.
-* 	* Clicking delete removes the channel and all messages within it.
+ 	* Clicking delete removes the channel and all messages within it.
 	* So that channels which are no longer necessary can be removed. 
 
 ***
 
 # Live Chat
 ## Create A Message
-* As a logged in User, I want to be able to post a Message with a input field in the channel im in
+* As a logged in User, I want to be able to post a Message with a input field in the channel I'm in
   * When I'm on the `/channels/:serverId/:channelId` page 
     * I can write and submit a new Message
       * So that I can share my Message
 ## View Message
-* As a logged in User, I want to be able to view any message in a individuale channel
+* As a logged in User, I want to be able to view any message in a individual channel
   * When I'm on the `/channels/:serverId/:channelId`
     * I can view all the past messages by scrolling up and the messages go in latest to oldest order
       * So that I can read others recent messages
 ## Delete Message
 * As a logged in User, I want to be able to delete a message I posted with a modal
-  * When I am on the `/channels/:serverId/:channelId` i can go to my message and delete it
+  * When I am on the `/channels/:serverId/:channelId` I can go to my message and delete it
       * So that I can read and I can delete the message
 ***
 # Reactions
