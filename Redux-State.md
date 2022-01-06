@@ -8,6 +8,11 @@
          username: "Demo",
          email: "demo@aa.io"
       },
+      2: {
+         id: 2,
+         username: "first",
+         email: "first@aa.io"
+      },
    },
    servers: {
       1: {
@@ -95,7 +100,7 @@
          message: 'message contetnt',
          channel_id: 1,
          user_id: 1,
-         reaction_ids: [1]
+         reaction_ids: [1, 2]
    },
       2: {
          id: 2,
@@ -109,7 +114,7 @@
          message: 'some stuff',
          channel_id: 2,
          user_id: 1,
-         reaction_ids: [2]
+         reaction_ids: []
    },
       4: {
          id: 4,
@@ -134,8 +139,8 @@
       },
       2: {
          id: 2,
-         message_id: 3,
-         user_id: 1,
+         message_id: 1,
+         user_id: 2,
          reaction: ':smile'
       },
       3: {
