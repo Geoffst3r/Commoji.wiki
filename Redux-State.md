@@ -1,3 +1,5 @@
+# Example Redux State
+
 ```javascript
 {
    users: {
@@ -128,19 +130,19 @@
          id: 1,
          message_id: 1,
          user_id: 1,
-         reaction: 'smile:1'
+         reaction: ':frown'
       },
       2: {
          id: 2,
          message_id: 3,
          user_id: 1,
-         reaction: 'frown:1'
+         reaction: ':smile'
       },
       3: {
          id: 3,
          message_id: 2,
          user_id: 1,
-         reaction: 'thumbsup:1'
+         reaction: ':rocket'
       },
    },
    session: {
