@@ -6,12 +6,16 @@
       1: {
          id: 1,
          username: "Demo",
-         email: "demo@aa.io"
+         email: "demo@aa.io",
+         server_ids: [1, 2],
+         reaction_ids: [1, 3]
       },
       2: {
          id: 2,
          username: "first",
-         email: "first@aa.io"
+         email: "first@aa.io",
+         server_ids: [],
+         reaction_ids: [2]
       },
    },
    servers: {
@@ -19,77 +23,63 @@
          id: 1,
          title: "Chores",
          description: "",
-         channel_ids: [1, 2, 3, 4]
+         channel_ids: [1, 2, 3, 4],
+         user_id: 1
       },
       2: {
          id: 2,
          title: "Groceries",
          description: "Things I've eaten and need more of",
-         channel_ids: [5, 6, 7, 8]
+         channel_ids: [5, 6, 7, 8],
+         user_id: 1
       },
    },
    channels: {
       1: {
          id: 1,
-         title: "Kitchen counters",
          description: "disinfect and rinse",
-         complete: false,
          server_id: 1,
          message_ids: [1, 2]
       },
       2: {
          id: 2,
-         title: "Clean toilet",
          description: "disinfect and rinse",
-         complete: false,
          server_id: 1,
          message_ids: [3, 4, 5]
       },
       3: {
          id: 3,
-         title: "Vacuum living room",
          description: "",
-         complete: true,
          server_id: 1,
          message_ids: []
       },
       4: {
          id: 4,
-         title: "Laundry",
          description: "Wash, Dry, Fold AND put it away, please",
-         complete: false,
          server_id: 1,
          message_ids: []
       },
       5: {
          id: 5,
-         title: "Bananas",
          description: "organic, slightly green",
-         complete: false,
          server_id: 2,
          message_ids: []
       },
       6: {
          id: 6,
-         title: "Eggs",
          description: "",
-         complete: false,
          server_id: 2,
          message_ids: []
       },
       7: {
          id: 7,
-         title: "Bread",
          description: "",
-         complete: false,
          server_id: 2,
          message_ids: []
       },
       8: {
          id: 8,
-         title: "Peanut Butter",
          description: "it better be crunchy",
-         complete: false,
          server_id: 2,
          message_ids: []
       },
