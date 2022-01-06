@@ -125,5 +125,9 @@
 * As a logged in User, I want to be able to Post a Reaction to a message
   * When I am on the `/channels/:serverId/:channelId` page:
       * I can click a messages `+` symbol to add a reaction to a specific message
+## Delete a Reaction
+* As a logged in User, I want to be able to Delete a Reaction to a message I've posted
+  * When I am on the `/channels/:serverId/:channelId` page:
+      * I can click on the reaction I've posted to Delete a reaction
 ***
 
