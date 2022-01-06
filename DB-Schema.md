@@ -3,8 +3,8 @@
 | Column name    | Data Type     | Details               |
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
-| username       | string        | not null, unique      |
-| email          | string        | not null, unique      |
+| username       | string(255)   | not null, unique      |
+| email          | string(255)   | not null, unique      |
 | hashedPassword | string.binary | not null              |
 
 ## Servers
@@ -12,7 +12,7 @@
 | Column name | Data Type    | Details               |
 |-------------|--------------|-----------------------|
 | id          | int          | not null, primary key |
-| title       | varchar(100) | not null              |
+| title       | string(100)  | not null              |
 | description | text         | not null              |
 | userId      | int          | not null, foreign key |
 
@@ -37,7 +37,7 @@
 | id          | int       | not null, primary key |
 | channelId   | int       | not null, foreign key |
 | message     | text      | not null              |
-| userId      | string    | not null, foreign key |
+| userId      | int       | not null, foreign key |
 | reactionId  | int       | foreign key           |
 
 * `userId` references `Users` table
@@ -51,7 +51,7 @@
 | id          | int       | not null, primary key |
 | channelId   | int       | not null, foreign key |
 | message     | text      | not null              |
-| userId      | string    | not null, foreign key |
+| userId      | int       | not null, foreign key |
 
 * `userId` references `Users` table
 * `channelId` references `Channels` table
