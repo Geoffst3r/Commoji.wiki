@@ -50,7 +50,7 @@
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | messageId   | int       | not null, foreign key |
-| reaction    | text      | not null              |
+| reaction    | string(50)| not null              |
 | userId      | int       | not null, foreign key |
 
 * `userId` references `Users` table
