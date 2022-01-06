@@ -24,7 +24,6 @@
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | description | text      | not null              |
-| userId      | int       | not null, foreign key |
 | serverId    | int       | not null, foreign key |
 
 * `userId` references `Users` table
