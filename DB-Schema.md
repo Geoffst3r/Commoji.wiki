@@ -15,6 +15,7 @@
 | id          | int          | not null, primary key |
 | title       | string(100)  | not null              |
 | description | text         | not null              |
+| image | string(255)         |               |
 | ownerId      | int          | not null, foreign key |
 
 * `userId` references `Users` table
