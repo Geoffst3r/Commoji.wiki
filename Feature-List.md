@@ -11,6 +11,7 @@ User Auth
 ## For all features listed below, the user has to be logged in
 1. Servers 
 > * Servers can be searched for, in addition to full CRUD functionality.
+> * When a server is created, the user creating the server can choose the server image from a list of available emojis
 2. Channels within Servers (To access the channels within the server, the user has to be a member of that server)
 > * If the user is the creator of the server, they have full CRUD functionality for channels within the server.
 3. Live Chat
