@@ -44,7 +44,7 @@
 
 ### Create Servers
 * As a logged in user, I want to be able to create new servers. I can do so by clicking the “+” for creation of a new server on the sidebar when I'm viewing the new server modal:
-    * I can choose a name for my new server and then press “create”.
+    * I can choose a name for my new server and a server image (if I want it) then press “create”.
         * I am redirected to my server page, which contains a pre-made “general” channel within it at ```channels/:serverId/:channelId``` page…
             * so that I can start making more channels and interacting with people who I invite to the new server
 
