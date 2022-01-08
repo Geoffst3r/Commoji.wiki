@@ -42,7 +42,6 @@
 
 * `userId` references `Users` table
 * `channelId` references `Channel` table
-* `ReactionId` references `Reaction` table
 
 ## Reactions
 
