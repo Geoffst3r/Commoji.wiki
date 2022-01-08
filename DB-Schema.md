@@ -54,4 +54,4 @@
 | userId      | int       | not null, foreign key |
 
 * `userId` references `Users` table
-* `channelId` references `Channels` table
+* `messageId` references `Messages` table
