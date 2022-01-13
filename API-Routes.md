@@ -27,10 +27,10 @@
 
 * `POST /api/channels/:serverId/:channelId/` - Add a message to a channel
 
-## `/api/messages/:messageId/:reaction`
+## `/api/reactions/:messageId/`
 ### 
-* `GET /api/messages/:messageId/:reaction` - Get all reactions from a message
-* `POST /api/messages/:messageId/:reaction` - Add a reaction to a message
+* `GET /api/reactions/:messageId/` - Get all reactions from a message
+* `POST /api/reactions/:messageId/` - Add a reaction to a message
 
 
 
