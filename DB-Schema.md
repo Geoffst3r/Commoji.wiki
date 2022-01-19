@@ -1,4 +1,5 @@
-![image](https://github.com/Geoffst3r/python-group-project/blob/main/images/Database%20Schema.PNG)
+[![db-diagram.png](https://i.postimg.cc/NjzGFCj1/db-diagram.png)](https://postimg.cc/K1thsNLz)
+
 ## Users
 
 | Column name    | Data Type     | Details               |
